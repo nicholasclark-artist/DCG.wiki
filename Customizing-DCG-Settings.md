@@ -17,7 +17,7 @@ Here, you'll find a list of all the settings associated with DCG. These settings
 
     class dcg_main_unitPoolEast { // dcg_main_unitPoolEast is the entry name, part of the main addon
         typeName = "ARRAY"; // data type
-        typeDetail = "POOL"; // detailed data type, entry is treated as a unit pool
+        typeDetail = "POOL"; // detailed data type, entry is treated as a pool
         value[] = { // entry value
             {"ALL","O_soldier_AR_F","O_medic_F","O_soldier_exp_F","O_soldier_GL_F"},    
             {"ALTIS","O_Soldier_AA_F","O_support_MG_F","O_soldier_M_F"}    
