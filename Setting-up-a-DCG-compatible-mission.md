@@ -21,7 +21,7 @@ class Params {
        texts[] = {"East", "Independent"};
        default = 0;
        setParam = 1; // determines if DCG should set parameter as missionNamespace variable, default is 0
-       typeName = "SIDE"; // data type, default is SCALAR
+       typeName = "SIDE"; // data type, default is "SCALAR"
     };
 };
 ```
