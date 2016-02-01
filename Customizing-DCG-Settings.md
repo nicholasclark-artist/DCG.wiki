@@ -24,4 +24,4 @@ Here, you'll find a list of all the settings associated with DCG. These settings
         };
     };
 
-If typeDetail is set as "POOL", then the first element of each nested array represents the map or [worldName](https://community.bistudio.com/wiki/worldName) that the following array elements will be used on. This allows mission designers to use specify a set of units for any map.
+If typeDetail is set as "POOL", then the first element of each nested array represents the map or [worldName](https://community.bistudio.com/wiki/worldName) that the following array elements will be used on. This allows mission designers to use customize settings per map.
