@@ -11,7 +11,7 @@ Here, you'll find a list of all the settings associated with DCG. These settings
 ### Settings Breakdown
     class dcg_patrol_enable { // dcg_patrol_enable is the entry name, part of the patrol addon      
         typeName = "SCALAR"; // data type   
-        typeDetail = ""; // detailed data type, usually left empty   
+        typeDetail = ""; // detailed data type, usually left as ""
         value = 1; // entry value   
     };
 
