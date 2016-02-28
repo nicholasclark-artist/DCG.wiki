@@ -18,7 +18,8 @@ class dcg_main_unitPoolEast { // dcg_main_unitPoolEast is the entry name, part o
     typeDetail = "POOL"; // detailed data type, entry is treated as a pool
     value[] = { // entry value
         {"ALL","O_soldier_AR_F","O_medic_F","O_soldier_exp_F","O_soldier_GL_F"},    
-        {"ALTIS","O_Soldier_AA_F","O_support_MG_F","O_soldier_M_F"}    
+        {"ALTIS","O_Soldier_AA_F","O_support_MG_F","O_soldier_M_F"}, // per map   
+        {"DCG_WEST","O_Soldier_AA_F","O_soldier_M_F"} // per mission
     };
 };
 ```
