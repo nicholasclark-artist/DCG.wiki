@@ -2,7 +2,7 @@ In order to customize DCG's settings, open **serverconfig.hpp** in userconfig\dc
 
 Here, you'll find a list of all the settings associated with DCG. These settings are loaded on the server as config entries under **DCG_serverSettings**. After mission start, the config entries are assigned as [missionNamespace](https://community.bistudio.com/wiki/missionNamespace) global variables. 
 
-If **typeDetail** is set as "POOL", then the first element of each nested array should represent the [worldName](https://community.bistudio.com/wiki/worldName) or [missionName](https://community.bistudio.com/wiki/missionName) that the following array elements will be used on. This allows mission designers to customize settings per map and per mission.
+If the **typeDetail** entry is set as "POOL", then the first element of each nested array should represent the [worldName](https://community.bistudio.com/wiki/worldName) or [missionName](https://community.bistudio.com/wiki/missionName) that the following array elements will be used on. This allows mission designers to customize settings per map and per mission.
 
 ### Settings Example
 
