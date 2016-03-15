@@ -15,7 +15,7 @@ class dcg_patrol_enable { // dcg_patrol_enable is the class name, part of the pa
 
 class dcg_main_unitPoolEast { // dcg_main_unitPoolEast is the class name, part of the main addon
     typeName = "ARRAY"; // data type
-    typeDetail = "POOL"; // detailed data type, entry is treated as a pool
+    typeDetail = "POOL"; // detailed data type, value is treated as a pool
     value[] = { // class value
         {"ALL","O_soldier_AR_F","O_medic_F","O_soldier_exp_F","O_soldier_GL_F"}, // all maps and missions 
         {"ALTIS","O_Soldier_AA_F","O_support_MG_F","O_soldier_M_F"}, // per map   
