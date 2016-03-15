@@ -7,17 +7,17 @@ If the **typeDetail** entry is set as "POOL", then the first element of each nes
 ### Settings Example
 
 ```
-class dcg_patrol_enable { // dcg_patrol_enable is the entry name, part of the patrol addon      
+class dcg_patrol_enable { // dcg_patrol_enable is the class name, part of the patrol addon      
     typeName = "SCALAR"; // data type   
     typeDetail = ""; // detailed data type, usually left as ""
-    value = 1; // entry value   
+    value = 1; // class value   
 };
 
-class dcg_main_unitPoolEast { // dcg_main_unitPoolEast is the entry name, part of the main addon
+class dcg_main_unitPoolEast { // dcg_main_unitPoolEast is the class name, part of the main addon
     typeName = "ARRAY"; // data type
     typeDetail = "POOL"; // detailed data type, entry is treated as a pool
-    value[] = { // entry value
-        {"ALL","O_soldier_AR_F","O_medic_F","O_soldier_exp_F","O_soldier_GL_F"},    
+    value[] = { // class value
+        {"ALL","O_soldier_AR_F","O_medic_F","O_soldier_exp_F","O_soldier_GL_F"}, // all maps and missions 
         {"ALTIS","O_Soldier_AA_F","O_support_MG_F","O_soldier_M_F"}, // per map   
         {"DCG_WEST","O_Soldier_AA_F","O_soldier_M_F"} // per mission
     };
