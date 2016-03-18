@@ -12,6 +12,8 @@ Dynamic Combat Generator allows mission makers to quickly populate their coopera
 
 Allowed data types for **typeName** are `SCALAR, BOOL, SIDE`.
 
+### Parameter Example
+
 ```
 class Params {
     class dcg_main_enemySide {
