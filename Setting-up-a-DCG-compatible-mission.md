@@ -1,5 +1,3 @@
-### Setting up a DCG compatible mission
-
 Dynamic Combat Generator allows mission makers to quickly populate their cooperative scenarios with content, however, there are a few steps to get everything running smoothly. 
 
 1. In the mission's init.sqf, assign the variable, **dcg_main_enemySide**, to the enemy's [side](https://community.bistudio.com/wiki/Side_relations) and assign the variable, **dcg_main_playerSide**, to the player's [side](https://community.bistudio.com/wiki/Side_relations). You can also assign variables using mission parameters; see #3 below.
