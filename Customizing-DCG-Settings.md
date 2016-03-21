@@ -1,4 +1,4 @@
-In order to customize DCG's settings, open **serverconfig.hpp** in userconfig\dcg\
+Open **serverconfig.hpp** in userconfig\dcg\ to customize DCG's settings.
 
 Here, you'll find a list of all the settings associated with DCG. These settings are loaded on the server as config entries under **DCG_serverSettings**. After mission start, the config entries are assigned as [missionNamespace](https://community.bistudio.com/wiki/missionNamespace) global variables. 
 
