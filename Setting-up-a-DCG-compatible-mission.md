@@ -4,7 +4,7 @@ Dynamic Combat Generator allows mission makers to quickly populate their coopera
 
 2. If you would like DCG to recognize an area of the map as the player's main base, create a marker or an object named **dcg_base** in the editor. 
     - Enemies will not spawn inside the player's base.
-    - Enemies that wander into the base will be deleted if the safezone* setting is on.
+    - Enemies that wander into the base will be deleted if the safezone* setting is enabled.
 
 3. You can also edit a DCG variable using [mission parameters](https://community.bistudio.com/wiki/Arma_3_Mission_Parameters) by adding the **setParam** and **typeName** entries to the params class of a mission's [description.ext](https://community.bistudio.com/wiki/Description.ext). 
 
