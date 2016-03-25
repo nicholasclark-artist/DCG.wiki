@@ -4,7 +4,7 @@ Here, you'll find a list of all the settings associated with DCG. These settings
 
 If the **typeDetail** entry is set as "POOL", then the first element of each nested array should represent the [worldName](https://community.bistudio.com/wiki/worldName) or [missionName](https://community.bistudio.com/wiki/missionName) that the following array elements will be used on. This allows mission designers to customize settings per map and per mission.
 
-### Settings Example
+### Settings Breakdown
 
 ```
 class dcg_patrol_enable { // dcg_patrol_enable is the class name, part of the patrol addon      
@@ -23,3 +23,11 @@ class dcg_main_unitPoolEast { // dcg_main_unitPoolEast is the class name, part o
     };
 };
 ```
+
+### Settings List
+| Setting       | Type          | Description |
+| ------------- |:-------------:| -----:|
+| NAME        | SCALAR        | ... |
+| NAME        | BOOL          |   ... |
+| NAME        | STRING        |   ... |
+| NAME        | ARRAY         |   ... |
