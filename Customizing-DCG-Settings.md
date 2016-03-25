@@ -23,11 +23,3 @@ class dcg_main_unitPoolEast { // dcg_main_unitPoolEast is the class name, part o
     };
 };
 ```
-
-### Settings List
-| Setting       | Type          | Description |
-| ------------- |:-------------:| -----:|
-| NAME        | SCALAR        | ... |
-| NAME        | BOOL          |   ... |
-| NAME        | STRING        |   ... |
-| NAME        | ARRAY         |   ... |
