@@ -1,9 +1,13 @@
 ### Main addon
     dependencies: cba
 
+    Common functions and settings used by other addons. 
+
 ### Approval addon
     dependencies: cba, dcg_main
 
+    
+    
 ### Civilian addon
     dependencies: cba, dcg_main
 
