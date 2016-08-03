@@ -2,7 +2,9 @@
     <img src="https://github.com/nicholasclark-artist/DCG/blob/master/media/dcg_logo_M.png" width="640">
 </p>
 
-Dynamic Combat Generator is an Arma 3 mod designed to help mission makers quickly enhance their cooperative scenarios.
+### What is DCG?
+
+Dynamic Combat Generator is an Arma 3 mod designed to help mission makers quickly enhance their cooperative scenarios by supplying a collection of easy to use, modular addons.
 
 ### How Do I Use DCG?
 The latest version of [Community Based Addons](https://forums.bistudio.com/topic/168277-cba-community-base-addons-arma-3/) is required on the server and client.
