@@ -5,8 +5,8 @@
 
 ### dcg_approval
     dependencies: cba, dcg_main
-
-
+    
+    Adds region based approval tracking, civilian questioning and hostile civilians.
 
 ### dcg_civilian
     dependencies: cba, dcg_main
