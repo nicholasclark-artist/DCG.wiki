@@ -11,31 +11,54 @@
 ### dcg_civilian
     dependencies: cba, dcg_main
 
-
+    Civilian unit, vehicle and animal spawn system.
 
 ### dcg_patrol
     dependencies: cba, dcg_main
 
+    Dynamic enemy unit and vehicle spawn system.
+
 ### dcg_occupy
     dependencies: cba, dcg_main
+
+    Introduces occupied map locations (villages, cities, capitals), fortified by enemy units. 
 
 ### dcg_task
     dependencies: cba, dcg_main
 
+    Spawns primary and secondary cooperative tasks that scale based on player count.
+
 ### dcg_fob
     dependencies: cba, dcg_main
+
+    Adds the ability to create a forward operating base.
 
 ### dcg_transport
     dependencies: cba, dcg_main
 
+    Adds the ability to call an AI controlled transport to taxi players around map.
+
+### dcg_radio
+    dependencies: cba, dcg_main
+
+    Handles ACRE2 and TFAR integration.
+
 ### dcg_ied
     dependencies: cba, dcg_main
+
+    Spawns dynamically placed IEDs throughout the map. 
 
 ### dcg_weather
     dependencies: cba, dcg_main
 
+    Sets the weather based on geographical location, season and time of day.
+
 ### dcg_cache
     dependencies: cba, dcg_main
 
+    Adds unit and vehicle caching system to improve performance.
+
 ### dcg_server
     dependencies: cba, dcg_main
+
+    Includes settings from Arma 3\userconfig\dcg\serverconfig.hpp
