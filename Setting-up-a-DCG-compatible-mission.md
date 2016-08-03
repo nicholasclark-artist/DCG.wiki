@@ -25,4 +25,4 @@ class Params {
 };
 ```
 
-*Easily customize the base's settings using serverconfig.hpp - See [Customizing DCG Settings](https://github.com/nicholasclark-artist/DCG/wiki/Customizing-DCG-Settings)
+*Settings such as the safezone are easily customizable using the serverconfig.hpp - See [Customizing DCG Settings](https://github.com/nicholasclark-artist/DCG/wiki/Customizing-DCG-Settings)
