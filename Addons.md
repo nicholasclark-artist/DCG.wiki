@@ -1,39 +1,41 @@
-### Main addon
+### dcg_main
     dependencies: cba
 
     Common functions and settings used by other addons. 
 
-### Approval addon
+### dcg_approval
     dependencies: cba, dcg_main
 
-    
-    
-### Civilian addon
+
+
+### dcg_civilian
     dependencies: cba, dcg_main
 
-### Patrol addon
+
+
+### dcg_patrol
     dependencies: cba, dcg_main
 
-### Occupy addon
+### dcg_occupy
     dependencies: cba, dcg_main
 
-### Task addon
+### dcg_task
     dependencies: cba, dcg_main
 
-### Fob addon
+### dcg_fob
     dependencies: cba, dcg_main
 
-### Transport addon
+### dcg_transport
     dependencies: cba, dcg_main
 
-### Ied addon
+### dcg_ied
     dependencies: cba, dcg_main
 
-### Weather addon
+### dcg_weather
     dependencies: cba, dcg_main
 
-### Cache addon
+### dcg_cache
     dependencies: cba, dcg_main
 
-### Server addon
+### dcg_server
     dependencies: cba, dcg_main
