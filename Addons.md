@@ -61,7 +61,7 @@
 ### dcg_respawn
     dependencies: cba, dcg_main
     
-    Restores player loadout on respawn
+    Restores player loadout on respawn.
 
 ### dcg_server
     dependencies: cba, dcg_main
