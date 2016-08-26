@@ -2,9 +2,13 @@ Open **serverconfig.hpp** in Arma 3\userconfig\dcg\ to customize DCG's settings.
 
 Here, you'll find a list of all the settings associated with DCG. These settings are loaded on the server as config entries under **DCG_serverSettings**. After mission start, the config entries are assigned as [missionNamespace](https://community.bistudio.com/wiki/missionNamespace) global variables. 
 
-If the **typeDetail** entry is set as "POOL", then the first element of each array represents the [worldName](https://community.bistudio.com/wiki/worldName) or [missionName](https://community.bistudio.com/wiki/missionName) that the following elements will be used on. This allows mission designers to customize settings per map and per mission.
+### Using typeDetail
 
-### Settings Breakdown
+The **typeDetail** entry determines how the associated value will be processed.
+- **POOL** - The first element of each array represents the [worldName](https://community.bistudio.com/wiki/worldName) or [missionName](https://community.bistudio.com/wiki/missionName) that the following elements will be used on. This allows mission designers to customize settings per map and per mission.
+- **WORLD** - This type is similar to POOL; however, duplicate array elements are not removed from the final array. 
+
+### Settings Example
 
 ```
 class dcg_patrol_enable { // dcg_patrol_enable is the class name, part of the patrol addon      
