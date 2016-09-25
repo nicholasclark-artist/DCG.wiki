@@ -16,7 +16,7 @@ DCG's settings are loaded on the server as config entries under **DCG_serverSett
 
 The **typeDetail** entry determines how the associated value will be processed.
 - **POOL** - The first element of each array represents the [worldName](https://community.bistudio.com/wiki/worldName) or [missionName](https://community.bistudio.com/wiki/missionName) that the following elements will be used on. This allows mission designers to customize settings per map and per mission.
-- **WORLD** - This type is similar to POOL; however, duplicate array elements are not removed from the final array. 
+- **WORLD** - This type is similar to POOL; however, duplicate elements are not removed from the final array. 
 
 ### Settings Example
 
