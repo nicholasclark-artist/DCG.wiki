@@ -6,7 +6,13 @@ Dynamic Combat Generator allows mission makers to quickly populate their coopera
     - Enemies will not spawn inside the player's base.
     - Enemies that wander into the base will be deleted if the safezone* setting is enabled.
 
-3. You can also edit a DCG variable using [mission parameters](https://community.bistudio.com/wiki/Arma_3_Mission_Parameters) by adding the **setParam** and **typeName** entries to the params class of a mission's [description.ext](https://community.bistudio.com/wiki/Description.ext). 
+*Settings such as the safezone are easily customizable using the _serverconfig.hpp_ - See [Customizing DCG Settings](https://github.com/nicholasclark-artist/DCG/wiki/Customizing-DCG-Settings)
+
+***
+
+**The following information is only necessary for advanced users.**     
+
+You can edit a DCG variable using [mission parameters](https://community.bistudio.com/wiki/Arma_3_Mission_Parameters) by adding the **setParam** and **typeName** entries to the params class of a mission's [description.ext](https://community.bistudio.com/wiki/Description.ext). 
 
 Allowed data types for **typeName** are `SCALAR, BOOL, SIDE`.
 
@@ -19,10 +25,8 @@ class Params {
        values[] = {0,2};
        texts[] = {"East", "Independent"};
        default = 0;
-       setParam = 1; // determines if DCG should set parameter as missionNamespace variable, default is 0
+       setParam = 1; // determines if DCG should set the parameter as a public missionNamespace variable, default is 0
        typeName = "SIDE"; // data type, default is "SCALAR"
     };
 };
 ```
-
-*Settings such as the safezone are easily customizable using the serverconfig.hpp - See [Customizing DCG Settings](https://github.com/nicholasclark-artist/DCG/wiki/Customizing-DCG-Settings)
