@@ -12,7 +12,7 @@ Dynamic Combat Generator allows mission makers to quickly populate their coopera
 
 **The following information is only necessary for advanced users.**     
 
-You can edit a DCG variable using [mission parameters](https://community.bistudio.com/wiki/Arma_3_Mission_Parameters) by adding the **setParam** and **typeName** entries to the params class of a mission's [description.ext](https://community.bistudio.com/wiki/Description.ext). 
+You can edit a DCG setting using [mission parameters](https://community.bistudio.com/wiki/Arma_3_Mission_Parameters) by adding the **setParam** and **typeName** entries to the params class of a mission's [description.ext](https://community.bistudio.com/wiki/Description.ext). 
 
 Allowed data types for **typeName** are `SCALAR, BOOL, SIDE`.
 
