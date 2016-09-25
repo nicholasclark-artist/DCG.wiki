@@ -1,8 +1,9 @@
-Follow the steps below to customize DCG's settings
-- Open the optionals folder in @dcg 
-- Copy _dcg_server.pbo_ to the addons folder in @dcg
-- Copy the userconfig folder to the root Arma 3 folder
-- Open _serverconfig.hpp_ in `\Arma 3\userconfig\dcg\`     
+Follow the steps below to customize DCG's settings      
+
+1. Open the optionals folder in @dcg 
+2. Copy _dcg_server.pbo_ to the addons folder in @dcg 
+3. Copy the userconfig folder to the root Arma 3 folder 
+4. Open _serverconfig.hpp_ in `\Arma 3\userconfig\dcg\`
 
 You'll find all the settings associated with DCG in the _serverconfig.hpp_.     
 
