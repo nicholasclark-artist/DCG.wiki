@@ -1,6 +1,16 @@
-Open **serverconfig.hpp** in Arma 3\userconfig\dcg\ to customize DCG's settings.
+Follow the steps below to customize DCG's settings
+- Open the optionals folder in @dcg 
+- Copy _dcg_server.pbo_ to the addons folder in @dcg
+- Copy the userconfig folder to the root Arma 3 folder
+- Open _serverconfig.hpp_ in `\Arma 3\userconfig\dcg\`     
 
-Here, you'll find a list of all the settings associated with DCG. These settings are loaded on the server as config entries under **DCG_serverSettings**. After mission start, the config entries are assigned as [missionNamespace](https://community.bistudio.com/wiki/missionNamespace) global variables. 
+You'll find all the settings associated with DCG in the _serverconfig.hpp_.     
+
+***
+
+**The following information is only necessary for advanced users.**     
+
+DCG's settings are loaded on the server as config entries under **DCG_serverSettings**. After mission start, the config entries are assigned as [missionNamespace](https://community.bistudio.com/wiki/missionNamespace) global variables. 
 
 ### Using typeDetail
 
