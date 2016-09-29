@@ -4,5 +4,3 @@ _WIP_
 _WIP_
 ### Approval Influence
 _WIP_
-### Keybindings
-_WIP_
