@@ -12,5 +12,5 @@ The latest version of [Community Based Addons](https://forums.bistudio.com/topic
 **Server Setup**
 - Extract the DCG and CBA zip files to the server's Arma 3 folder
 - After extracting the files, @dcg and @cba_a3 should exist in the server's Arma 3 directory
+- To configure a mission for DCG, take a quick look at [Setting up a DCG compatible mission](https://github.com/nicholasclark-artist/DCG/wiki/Setting-up-a-DCG-compatible-mission)
 - If you wish to customize DCG's settings, check out [Customizing DCG settings](https://github.com/nicholasclark-artist/DCG/wiki/Customizing-DCG-Settings)
-- If you would like to set up a mission for DCG, take a quick look at [Setting up a DCG compatible mission](https://github.com/nicholasclark-artist/DCG/wiki/Setting-up-a-DCG-compatible-mission)
