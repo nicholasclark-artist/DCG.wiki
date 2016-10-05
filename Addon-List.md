@@ -30,7 +30,7 @@ region based approval tracking, unit questioning and hostile civilians
 	<summary>settings</summary>
     **dcg_approval_enable** - enable/disable addon      
     **dcg_approval_multiplier** - approval progression multiplier       
-    **dcg_approval_hostileCooldown** - hostile civilian cooldown        
+    **dcg_approval_hostileCooldown** - time in seconds between potential hostile civilian spawns  
 </details>
 
 ***
@@ -38,7 +38,7 @@ region based approval tracking, unit questioning and hostile civilians
 ### dcg_civilian
 dependencies: cba, dcg_main
 
-civilian unit, vehicle and animal spawn system.
+civilian unit, vehicle and animal spawn system
 
 <details>
     <summary>settings</summary>
@@ -48,15 +48,25 @@ civilian unit, vehicle and animal spawn system.
     **dcg_civilian_countCity** - city type location unit count      
     **dcg_civilian_countVillage** - village type location unit count        
     **dcg_civilian_vehMaxCount** - max number of civilian vehicles allowed on map at any given time     
-    **dcg_civilian_vehCooldown** - civilian vehicle spawn cooldown      
+    **dcg_civilian_vehCooldown** - time in seconds between potential civilian vehicle spawns      
 </details>
 
 ***
 
 ### dcg_patrol
-    dependencies: cba, dcg_main
+dependencies: cba, dcg_main
 
-    Dynamic enemy unit and vehicle spawn system.
+enemy unit and vehicle spawn system
+
+<details>
+    <summary>settings</summary>
+    **dcg_patrol_enable** - enable/disable addon        
+    **dcg_patrol_cooldown** - time in seconds between potential patrol spawns       
+    **dcg_patrol_groupsMaxCount** - max number of patrols allowed on map at any given time      
+    **dcg_patrol_vehChance** - chance of spawning vehicle patrol        
+</details>
+
+***
 
 ### dcg_occupy
     dependencies: cba, dcg_main
