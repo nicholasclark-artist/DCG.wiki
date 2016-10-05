@@ -128,24 +128,64 @@ adds the ability to call an AI controlled transport to taxi players around map
 ***
 
 ### dcg_radio
-    dependencies: cba, dcg_main
+dependencies: cba, dcg_main
 
-    Handles ACRE2 and TFAR integration.
+handles acre2 and tfar integration
+
+<details>
+    <summary>settings</summary>
+    **dcg_radio_enable** - enable/disable addon     
+    **dcg_radio_tfar_command** - radio used for tfar command net        
+    **dcg_radio_tfar_support** - radio used for tfar support net        
+    **dcg_radio_tfar_squad** - radio used for tfar squad net        
+    **dcg_radio_acre_command** - radio used for acre2 command net       
+    **dcg_radio_acre_support** - radio used for acre2 support net       
+    **dcg_radio_acre_squad** - radio used for acre2 squad net       
+    **dcg_radio_commandNet** - list of players assigned to command net      
+    **dcg_radio_supportNet** - list of players assigned to support net      
+    **dcg_radio_squadNet** - list of players assigned to squad net      
+</details>
+
+***
 
 ### dcg_ied
-    dependencies: cba, dcg_main
+dependencies: cba, dcg_main
 
-    Spawns dynamically placed IEDs throughout the map. 
+spawns roadside IEDs throughout the map
 
+<details>
+    <summary>settings</summary>
+    **dcg_ied_enable** - enable/disable addon     
+</details>
+
+***
 ### dcg_weather
-    dependencies: cba, dcg_main
+dependencies: cba, dcg_main
 
-    Sets the weather based on geographical location, season and time of day.
+sets the weather based on geographical location, season and time of day
+
+<details>
+    <summary>settings</summary>
+    **dcg_weather_enable** - enable/disable addon       
+    **dcg_weather_season** - season to set at mission start (-1 = random, 0 = summer, 1 = fall, 2 = winter, 3 = spring)     
+    **dcg_weather_time** - time of day to set at mission start (-1 = random, 0 = morning, 1 = midday, 2 = evening, 3 = night)       
+    **dcg_weather_mapData** - list of weather data by map name, array elements represent average cloud coverage in a given month        
+</details>
+
+***
 
 ### dcg_cache
-    dependencies: cba, dcg_main
+dependencies: cba, dcg_main
 
-    Adds unit and vehicle caching system to improve performance.
+adds unit and vehicle caching system to improve performance
+
+<details>
+    <summary>settings</summary>
+    **dcg_cache_enable** - enable/disable addon     
+    **dcg_cache_dist** - distance at which units will be cached     
+</details>
+
+***
 
 ### dcg_respawn
     dependencies: cba, dcg_main
