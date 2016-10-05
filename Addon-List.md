@@ -28,7 +28,7 @@ region based approval tracking, unit questioning and hostile civilians
 
 <details>
 	<summary>settings</summary>
-    **dcg_approval_enable** - enable/disable switch for approval addon      
+    **dcg_approval_enable** - enable/disable addon      
     **dcg_approval_multiplier** - approval progression multiplier       
     **dcg_approval_hostileCooldown** - hostile civilian cooldown        
 </details>
@@ -42,7 +42,7 @@ civilian unit, vehicle and animal spawn system.
 
 <details>
     <summary>settings</summary>
-    **dcg_civilian_enable** - enable/disable switch for addon       
+    **dcg_civilian_enable** - enable/disable addon       
     **dcg_civilian_spawnDist** - distance from location that civilians will spawn       
     **dcg_civilian_countCapital** - capital type location unit count        
     **dcg_civilian_countCity** - city type location unit count      
