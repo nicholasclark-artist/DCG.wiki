@@ -188,11 +188,20 @@ adds unit and vehicle caching system to improve performance
 ***
 
 ### dcg_respawn
-    dependencies: cba, dcg_main
-    
-    Restores player loadout on respawn.
+dependencies: cba, dcg_main
+
+restores player loadout on respawn
+
+<details>
+    <summary>settings</summary>
+    **dcg_respawn_enable** - enable/disable addon       
+</details>
+
+***
 
 ### dcg_server
-    dependencies: cba, dcg_main
+dependencies: cba, dcg_main
 
-    Includes settings from Arma 3\userconfig\dcg\serverconfig.hpp
+includes settings from arma 3\userconfig\dcg\serverconfig.hpp
+
+***
