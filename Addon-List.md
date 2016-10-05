@@ -69,24 +69,63 @@ enemy unit and vehicle spawn system
 ***
 
 ### dcg_occupy
-    dependencies: cba, dcg_main
+dependencies: cba, dcg_main
 
-    Introduces occupied map locations (villages, cities, capitals), fortified by enemy units. 
+introduces occupied map locations (villages, cities, capitals) fortified by enemy units
+
+<details>
+    <summary>settings</summary>
+    **dcg_occupy_enable** - enable/disable addon        
+    **dcg_occupy_cooldown** - time in seconds between occupation of map locations       
+    **dcg_occupy_locationCount** - number of locations to be occupied at once       
+    **dcg_occupy_infCount** - enemy unit count in location, actual setting is type specific     
+    **dcg_occupy_vehCount** - enemy land vehicle count in location, actual setting is type specific     
+    **dcg_occupy_airCount** - enemy air vehicle count in location, actual setting is type specific      
+</details>
+
+***
 
 ### dcg_task
-    dependencies: cba, dcg_main
+dependencies: cba, dcg_main
 
-    Spawns primary and secondary cooperative tasks that scale based on player count.
+spawns primary and secondary cooperative tasks that scale based on player count
 
+<details>
+    <summary>settings</summary>
+    **dcg_task_enable** - enable/disable addon      
+    **dcg_task_cooldown** - time in seconds between task spawns     
+</details>
+
+***
 ### dcg_fob
-    dependencies: cba, dcg_main
+dependencies: cba, dcg_main
 
-    Adds the ability to create a forward operating base.
+adds the ability to create a forward operating base
+
+<details>
+    <summary>settings</summary>
+    **dcg_fob_enable** - enable/disable addon       
+    **dcg_fob_name** - forward operating base name      
+    **dcg_fob_range** - forward operating base size     
+    **dcg_fob_placingMultiplier** - cost multiplier for placing objects in fob interface, should be a negative number       
+    **dcg_fob_deletingMultiplier** - cost multiplier for deleting objects in fob interface, should be a positive number     
+</details>
+
+***
 
 ### dcg_transport
-    dependencies: cba, dcg_main
+dependencies: cba, dcg_main
 
-    Adds the ability to call an AI controlled transport to taxi players around map.
+adds the ability to call an AI controlled transport to taxi players around map
+
+<details>
+    <summary>settings</summary>
+    **dcg_transport_enable** - enable/disable addon       
+    **dcg_transport_maxCount** - max number of transport vehicles allowed on map at any given time      
+    **dcg_transport_cooldown** - time in seconds between transport requests       
+</details>
+
+***
 
 ### dcg_radio
     dependencies: cba, dcg_main
