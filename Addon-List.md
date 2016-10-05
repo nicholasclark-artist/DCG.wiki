@@ -36,9 +36,22 @@ region based approval tracking, unit questioning and hostile civilians
 ***
 
 ### dcg_civilian
-    dependencies: cba, dcg_main
+dependencies: cba, dcg_main
 
-    Civilian unit, vehicle and animal spawn system.
+civilian unit, vehicle and animal spawn system.
+
+<details>
+    <summary>settings</summary>
+    **dcg_civilian_enable** - enable/disable switch for addon       
+    **dcg_civilian_spawnDist** - distance from location that civilians will spawn       
+    **dcg_civilian_countCapital** - capital type location unit count        
+    **dcg_civilian_countCity** - city type location unit count      
+    **dcg_civilian_countVillage** - village type location unit count        
+    **dcg_civilian_vehMaxCount** - max number of civilian vehicles allowed on map at any given time     
+    **dcg_civilian_vehCooldown** - civilian vehicle spawn cooldown      
+</details>
+
+***
 
 ### dcg_patrol
     dependencies: cba, dcg_main
