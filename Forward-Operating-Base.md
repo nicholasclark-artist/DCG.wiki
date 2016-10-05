@@ -1,5 +1,5 @@
 ### Overview
-The Forward Operating Base system allows players to function tactically on the battlefield. The system includes base building using the Zues interface, a player respawn position, integration with DCG's approval addon and more.
+The Forward Operating Base system allows players to function tactically on the battlefield. It includes base building using the Zues interface, a player respawn position, integration with DCG's approval addon and more.
 
 ### Ownership
 Players exist in two categories in relation to the FOB, controllers and requestors. There can only be one controller at any given time and any player can request control of the Forward Operating Base. If there is no FOB controller or the current controller disconnects then a player's request is automatically accepted.
