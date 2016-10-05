@@ -28,7 +28,9 @@ region based approval tracking, unit questioning and hostile civilians
 
 <details>
 	<summary>settings</summary>
-
+    **dcg_approval_enable** - enable/disable switch for approval addon      
+    **dcg_approval_multiplier** - approval progression multiplier       
+    **dcg_approval_hostileCooldown** - hostile civilian cooldown        
 </details>
 
 ***
