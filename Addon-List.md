@@ -1,12 +1,37 @@
 ### dcg_main
-    dependencies: cba
+dependencies: cba
 
-    Common functions and settings used by other addons. 
+common functions and settings used by other addons
+
+<details>
+	<summary>settings</summary>
+	**dcg_main_init** - list of map and mission names where dcg is enabled     
+	**dcg_main_debug** - enable/disable debug mode     
+	**dcg_main_loadData** - load data saved to server's profile, data is mission specific      
+	**dcg_main_baseName** - main base name     
+	**dcg_main_baseRadius** - main base size       
+	**dcg_main_baseSafezone** - enable/disable removal of enemy units from main base       
+	**dcg_main_blacklistLocations** - list of city names that dcg will exclude from all addons     
+	**dcg_main_unitPool** - list of units used in all addons, actual setting is side specific      
+	**dcg_main_vehPool** - list of land vehicles used in all addons, actual setting is side specific       
+    **dcg_main_airPool** - list of air vehicles used in all addons, actual setting is side specific     
+    **dcg_main_sniperPool** - list of sniper units used in all addons, actual setting is side specific      
+    **dcg_main_officerPool** - list of officer units used in all addons, actual setting is side specific        
+</details>
+
+***
 
 ### dcg_approval
-    dependencies: cba, dcg_main
-    
-    Adds region based approval tracking, unit questioning and hostile civilians.
+dependencies: cba, dcg_main
+
+region based approval tracking, unit questioning and hostile civilians
+
+<details>
+	<summary>settings</summary>
+
+</details>
+
+***
 
 ### dcg_civilian
     dependencies: cba, dcg_main
