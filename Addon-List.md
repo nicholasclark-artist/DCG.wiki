@@ -10,7 +10,7 @@ common functions and settings used by other addons
 	**dcg_main_loadData** - load data saved to server's profile, data is mission specific      
 	**dcg_main_baseName** - main base name     
 	**dcg_main_baseRadius** - main base size       
-	**dcg_main_baseSafezone** - enable/disable removal of enemy units from main base       
+	**dcg_main_baseSafezone** - enable/disable removal of enemy units from main base (uses base radius)      
 	**dcg_main_blacklistLocations** - list of city names that dcg will exclude from all addons     
 	**dcg_main_unitPool** - list of units used in all addons, actual setting is side specific      
 	**dcg_main_vehPool** - list of land vehicles used in all addons, actual setting is side specific       
