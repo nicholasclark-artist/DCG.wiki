@@ -19,10 +19,11 @@ There are three layers to the settings framework. The server config and mission 
 An overview of the mission parameters framework is located [here](https://community.bistudio.com/wiki/Arma_3_Mission_Parameters).  
 1. Create a Params class in the mission's [description.ext](https://community.bistudio.com/wiki/Description.ext)     
 2. Create a class with the same name as the desired setting     
-3. Add the **dcg_setting** entry to the class     
+3. Add the **typeName** entry to the class      
+4. Add the **dcg_setting** entry to the class          
   - allowed values are 1 (ON) and 0 (OFF)
   - **the setting will not work without this entry**
-4. Add the **typeName** entry to the class     
+
 
 #### Parameter Example
 ```
