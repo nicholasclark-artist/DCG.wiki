@@ -92,6 +92,7 @@ adds the ability to create a forward operating base
 | dcg_fob_range | forward operating base size |
 | dcg_fob_placingMultiplier | cost multiplier for placing objects in fob interface, should be a negative number |
 | dcg_fob_deletingMultiplier | cost multiplier for deleting objects in fob interface, should be a positive number |
+| dcg_fob_whitelist | list of players that can handle fob, use "all" to allow all players |
 
 ***
 
