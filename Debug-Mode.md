@@ -1,3 +1,5 @@
-At any time during a mission, `dcg_main_debug = 1;` may be run on the server to enable DCG's debug mode. 
+At any time during a mission, calling `[true] call dcg_main_fnc_debug` on the server will enable DCG's debug mode.
 
-This will print useful information to the server's RPT file and hopefully assist in fixing any issues. If debug mode is enabled at preInit, additional data will be logged and displayed on the in-game map. 
+*Regardless of debug mode's state, DCG will print information to the server's RPT file to assist in fixing any issues. For more information on RPT files, see [Crash Files](https://community.bistudio.com/wiki/Crash_Files#Arma_3).*
+
+[img]
