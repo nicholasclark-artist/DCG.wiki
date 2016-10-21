@@ -10,4 +10,4 @@ Dynamic Combat Generator allows mission makers to quickly populate their coopera
     - Enemies will not spawn inside the main base.
     - Enemies that wander into the main base will be deleted if **dcg_main_baseSafezone** is enabled.
 
-*Settings such as **dcg_main_baseSafezone** are easily customizable using the settings framework - See [Customizing DCG Settings](https://github.com/nicholasclark-artist/DCG/wiki/Customizing-DCG-Settings).*
+*Settings such as __dcg_main_baseSafezone__ are easily customizable using the settings framework - See [Customizing DCG Settings](https://github.com/nicholasclark-artist/DCG/wiki/Customizing-DCG-Settings).*
