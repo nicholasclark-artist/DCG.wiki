@@ -1,11 +1,11 @@
-[icon_attack]: https://community.bistudio.com/wikidata/images/c/c9/bis_tasktype_attack.png "icon_attack"
-[icon_defend]: https://community.bistudio.com/wikidata/images/6/6a/bis_tasktype_defend.png "icon_defend"
-[icon_destroy]: https://community.bistudio.com/wikidata/images/f/f8/bis_tasktype_destroy.png "icon_destroy"
-[icon_kill]: https://community.bistudio.com/wikidata/images/e/e7/bis_tasktype_kill.png "icon_kill"
-[icon_run]: https://community.bistudio.com/wikidata/images/2/27/bis_tasktype_run.png "icon_run"
-[icon_meet]: https://community.bistudio.com/wikidata/images/1/1d/bis_tasktype_meet.png "icon_meet"
-[icon_repair]: https://community.bistudio.com/wikidata/images/c/cb/bis_tasktype_repair.png "icon_repair"
-[icon_search]: https://community.bistudio.com/wikidata/images/0/0e/bis_tasktype_search.png "icon_search"
+[icon_attack]: https://github.com/nicholasclark-artist/DCG/wiki/media/bis_tasktype_attack.png "icon_attack"
+[icon_defend]: https://github.com/nicholasclark-artist/DCG/wiki/media/bis_tasktype_defend.png "icon_defend"
+[icon_destroy]: https://github.com/nicholasclark-artist/DCG/wiki/media/bis_tasktype_destroy.png "icon_destroy"
+[icon_kill]: https://github.com/nicholasclark-artist/DCG/wiki/media/bis_tasktype_kill.png "icon_kill"
+[icon_run]: https://github.com/nicholasclark-artist/DCG/wiki/media/bis_tasktype_run.png "icon_run"
+[icon_meet]: https://github.com/nicholasclark-artist/DCG/wiki/media/bis_tasktype_meet.png "icon_meet"
+[icon_repair]: https://github.com/nicholasclark-artist/DCG/wiki/media/bis_tasktype_repair.png "icon_repair"
+[icon_search]: https://github.com/nicholasclark-artist/DCG/wiki/media/bis_tasktype_search.png "icon_search"
 
 ### Overview
 DCG's task framework consists of two categories. **Primary tasks** are involved scenarios that require a group of players to successfully coordinate. While, **secondary tasks** are smaller endeavors that can be accomplished by a single player. These categories allow the task framework to accommodate a range of player counts. The framework also adjust the number of units present per task based on the current player count.
