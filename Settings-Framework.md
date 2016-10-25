@@ -2,11 +2,12 @@
 
 DCG's settings are loaded on the server as config entries. After mission start, the entries are assigned as missionNamespace global variables.
 
-There are three layers to the settings framework. The server config and mission parameters are adjustable, allowing server admins and mission designers to overwrite the mod config settings. This allows for easy customization without adding dependencies.
+There are four layers to the settings framework. The server config, mission config and mission parameters are adjustable, allowing server admins and mission designers to overwrite the mod config settings. This allows for easy customization without adding mission dependencies.
 
 1. mod config
 2. server config
-3. mission parameters
+3. mission config
+4. mission parameters
 
 ### Server Config Setup
 
@@ -15,33 +16,54 @@ There are three layers to the settings framework. The server config and mission 
 3. Copy the userconfig folder to the root Arma 3 folder
 4. Open *serverconfig.hpp* in `\Arma 3\userconfig\dcg\` and edit the desired values
 
+### Mission Config Setup
+
+1. Open or create the [description.ext](https://community.bistudio.com/wiki/Description.ext) for the desired mission
+2. Create a class named *dcg_settings*
+3. Add a class with the same name as the desired setting    
+4. Add the required entries as shown in the example below         
+
+```
+class dcg_settings {
+    class dcg_radio_enable {
+    	typeName = "SCALAR";
+    	value = 1;
+    };
+    class dcg_radio_commandNet {
+    	typeName = "ARRAY";
+    	value[] = {
+    		"plt_co",
+    		"a_sl",
+    		"b_sl"
+    	};
+    };
+};
+```
+
 ### Mission Parameters Setup
-An overview of the mission parameters framework is located [here](https://community.bistudio.com/wiki/Arma_3_Mission_Parameters).  
-1. Create a Params class in the mission's [description.ext](https://community.bistudio.com/wiki/Description.ext)     
-2. Create a class with the same name as the desired setting     
-3. Add the **typeName** entry to the class      
-4. Add the **dcg_setting** entry to the class          
-  - allowed values are 1 (ON) and 0 (OFF)
-  - **the setting will not work without this entry**
+An overview of ARMA's mission parameters framework is located [here](https://community.bistudio.com/wiki/Arma_3_Mission_Parameters).  
+1. Create a _Params_ class in the mission's [description.ext](https://community.bistudio.com/wiki/Description.ext)     
+2. Create a class with the same name as the desired setting       
+3. Add the required entries as shown in the example below          
+  - **the setting will not work without the dcg_setting entry**
 
-
-#### Parameter Example
 ```
 class Params {
-    class dcg_main_enemySide {
-       title = "Enemy Side";
-       values[] = {0,2};
-       texts[] = {"East", "Independent"};
-       default = 0;
-       dcg_setting = 1;
-       typeName = "SIDE";
+        class dcg_main_enemySide {
+        title = "Enemy Side";
+        values[] = {0,2};
+        texts[] = {"East", "Independent"};
+        default = 0;
+        dcg_setting = 1;
+        typeName = "SIDE";
     };
 };
 ```
 
 ### Using TypeName
 The **typeName** entry determines how DCG will process the setting's value.     
-The allowed data types are `SCALAR, STRING, BOOL, SIDE, ARRAY, POOL, WORLD`.
+Server and mission configs can evaluate the following data types `SCALAR, STRING, BOOL, SIDE, ARRAY, POOL, WORLD`.    
+Mission parameters can evaluate the following data types `SCALAR, BOOL, SIDE`.
 
 - SCALAR
   - value is of type NUMBER

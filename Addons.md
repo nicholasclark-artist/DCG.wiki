@@ -26,6 +26,7 @@ common functions and settings used by other addons
 | dcg_main_init | list of map and mission names where dcg is enabled |
 | dcg_main_debug | enable/disable debug mode |
 | dcg_main_loadData | load data saved to server's profile, data is mission specific |
+| dcg_main_autosave | enable/disable automatic mission data saving |
 | dcg_main_baseName | main base name |
 | dcg_main_baseRadius | main base radius |
 | dcg_main_baseSafezone | enable/disable main base safezone, enemies and tasks cannot spawn in safezone |
