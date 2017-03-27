@@ -7,4 +7,4 @@ Dynamic Combat Generator features a save system that lets players continue a coo
 - you cannot load a save created with a different version of DCG
 - vehicle inventories are not saved
 - call `object setVariable ["dcg_main_saveObject",true]` on the server to save a non-DCG object
-    - do not use this on objects created using the FOB
+    - do not use this on objects created using *dcg_fob*

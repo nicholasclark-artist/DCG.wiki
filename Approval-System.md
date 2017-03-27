@@ -1,4 +1,4 @@
-The *dcg_approval* tracks how players interact with the AI in their cooperative scenario. Events such as liberating a city, building a forward operating base and killing a non-hostile civilian influence your approval value. This value is used to determine how helpful locals will be, the chance of civilian hostility and more. Approval is tracked regionally; this means player events will only influence a specific area, allowing for a more dynamic environment.
+*dcg_approval* tracks how players interact with the AI in their cooperative scenario. Events such as liberating a city, building a forward operating base and killing a non-hostile civilian influence your approval value. This value is used to determine how helpful locals will be, the chance of civilian hostility and more. Approval is tracked regionally; this means player events will only influence a specific area, allowing for a more dynamic environment.
 
 ### Regions
 The approval regions are based on a grid system where each cell has its own approval value. Players can check a specific region's stats at any time as shown in the image below.
@@ -14,9 +14,6 @@ At any time a player can question a civilian unit. The civilian will respond bas
 ![img_approval_question](https://github.com/nicholasclark-artist/DCG/wiki/media/approval_question.jpg)
 
 #### Hostile Civilians
-
 Each region has a safety value that's used to calculate the chance of rebels and suicide bombings.
 
 ![img_approval_rebels](https://github.com/nicholasclark-artist/DCG/wiki/media/approval_rebels.jpg)
-
-![img_approval_bomber](https://github.com/nicholasclark-artist/DCG/wiki/media/approval_bomber.jpg)

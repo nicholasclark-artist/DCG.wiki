@@ -2,13 +2,13 @@
 This framework allows server admins and mission designers to change the default mod config settings. There are five layers to the settings framework and each layer overwrites the preceding layer. For simplicity, most settings are only adjustable at the CBA Settings layer.
 
 1. mod config (default settings)
-2. [server config](#Server Config Setup)
-3. [mission config](#Mission Config Setup)
-4. [mission parameters](#Mission Parameters Setup)
-5. [cba settings](#Using CBA Settings)
+2. [server config](#Server-Config-Setup)
+3. [mission config](#Mission-Config-Setup)
+4. [mission parameters](#Mission-Parameters-Setup)
+5. [cba settings](#Using-CBA-Settings)
 
 ### Using CBA Settings
-More information on CBA's settings framework is located [here](https://github.com/CBATeam/CBA_A3/wiki/Settings-System).   
+*More information on CBA's settings framework is located [here](https://github.com/CBATeam/CBA_A3/wiki/Settings-System).*   
 
 Community Based Addon's settings framework allows server admins to tweak DCG's settings ingame. By far, it is the easiest way to adjust a setting.
 
@@ -27,7 +27,8 @@ _Supported types: `SCALAR, STRING, BOOL, SIDE, ARRAY, POOL, WORLD`_
 _Supported types: `SCALAR, STRING, BOOL, SIDE, ARRAY, POOL, WORLD`_
 1. Open or create a [*description.ext*](https://community.bistudio.com/wiki/Description.ext) for the desired mission
 2. Create a class named *dcg_settings*
-3. Add a class with the same name as the desired setting       
+3. Add a class with the same name as the desired setting
+    - A full list of DCG's settings can be exported from the EDEN editor tools menu
 
 ```
 class dcg_settings {

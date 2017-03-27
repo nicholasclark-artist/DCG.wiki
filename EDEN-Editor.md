@@ -1,5 +1,3 @@
-[img_exportPool]: https://github.com/nicholasclark-artist/DCG/wiki/media/tool_export_pool.jpg "img_exportPool"
-
 Dynamic Combat Generator comes with a few editor tools to complement the [Settings Framework](https://github.com/nicholasclark-artist/DCG/wiki/Settings-Framework).
 
 ### Export Default Settings
@@ -16,4 +14,4 @@ This tool is useful for creating custom unit pools. It grabs your selected objec
 4. Export objects to clipboard using `(TOOLS >> DYNAMIC COMBAT GENERATOR >> EXPORT POOL FROM SELECTION)`     
 5. Paste entry into appropriate class in server config or mission config, see [Settings Framework](https://github.com/nicholasclark-artist/DCG/wiki/Settings-Framework)
 
-![][img_exportPool]
+![img_exportPool](https://github.com/nicholasclark-artist/DCG/wiki/media/tool_export_pool.jpg)

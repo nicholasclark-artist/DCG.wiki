@@ -1,11 +1,11 @@
 ### FOB Ownership
-At any given time there can only be one player handling the Forward Operating Base. The FOB controller can use the base building tools, utilize an aerial recon drone and transfer control to another player.
+At any given time there can only be one player handling the Forward Operating Base. The FOB controller can use base building tools, utilize an aerial recon drone and transfer control to another player.
 
 Server admins can choose what players are allowed to control the FOB using the settings framework.
 
 To transfer control to a nearby player, the FOB controller must target the desired player and use the appropriate action in the action menu. If ACE is enabled, the action will reside in the target player's interaction menu.
 
-If the FOB controller disconnects, any allowed player can assume control using the action menu or ACE self interaction menu.
+If the FOB controller disconnects, any allowed player can assume control using the action menu.
 
 ### Handling Curators (Zeus)
 A player can only be assigned to one [curator](https://community.bistudio.com/wiki/Curator) at a time. In order to preserve compatibility with external content, DCG includes a simple workaround for this limitation.

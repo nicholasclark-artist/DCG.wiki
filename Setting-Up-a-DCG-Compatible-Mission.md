@@ -1,5 +1,5 @@
 ### Setting Player and Enemy Sides
-Before starting a mission be sure to set the player and enemy sides using the [CBA Settings Framework](https://github.com/nicholasclark-artist/DCG/wiki/Settings-Framework). Please note, you'll need to restart the mission to apply the new setting values.
+Before starting a mission, be sure to set the player and enemy sides using the [CBA Settings Framework](https://github.com/nicholasclark-artist/DCG/wiki/Settings-Framework). Please note, you'll need to restart the mission to apply the new setting values.
 
 *Note, mission designers can force the player and enemy sides using CBA Settings in the EDEN Editor.*
 
