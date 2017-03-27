@@ -1,48 +1,50 @@
-### Overview and Load Order
+### Load Order
+This framework allows server admins and mission designers to change the default mod config settings. There are five layers to the settings framework and each layer overwrites the preceding layer. For simplicity, most settings are only adjustable at the CBA Settings layer.
 
-DCG's settings are loaded on the server as config entries. After mission start, the entries are assigned as missionNamespace global variables.
+1. mod config (default settings)
+2. [server config](#Server Config Setup)
+3. [mission config](#Mission Config Setup)
+4. [mission parameters](#Mission Parameters Setup)
+5. [cba settings](#Using CBA Settings)
 
-There are four layers to the settings framework. The server config, mission config and mission parameters are adjustable, allowing server admins and mission designers to overwrite the mod config settings. This allows for easy customization without adding mission dependencies.
+### Using CBA Settings
+More information on CBA's settings framework is located [here](https://github.com/CBATeam/CBA_A3/wiki/Settings-System).   
 
-1. mod config
-2. server config
-3. mission config
-4. mission parameters
+Community Based Addon's settings framework allows server admins to tweak DCG's settings ingame. By far, it is the easiest way to adjust a setting.
+
+The CBA Setting's menu can be accessed from the pause menu during a mission via `(OPTIONS >> GAME >> CONFIGURE ADDONS)` or directly during the briefing screen. DCG will only recognize settings in the server and mission tabs, settings adjusted through the client tab are ignored. Please note, a **mission restart is required for a setting change to take effect.**
+
+<img src="https://github.com/nicholasclark-artist/DCG/wiki/media/setting_sides.jpg" width="800">
 
 ### Server Config Setup
-
+_Supported types: `SCALAR, STRING, BOOL, SIDE, ARRAY, POOL, WORLD`_
 1. Open the optionals folder in @dcg
 2. Copy *dcg_server.pbo* to the addons folder in @dcg
 3. Copy the userconfig folder to the root Arma 3 folder
 4. Open *serverconfig.hpp* in `\Arma 3\userconfig\dcg\` and edit the desired values
 
 ### Mission Config Setup
-
-1. Open or create the [description.ext](https://community.bistudio.com/wiki/Description.ext) for the desired mission
+_Supported types: `SCALAR, STRING, BOOL, SIDE, ARRAY, POOL, WORLD`_
+1. Open or create a [*description.ext*](https://community.bistudio.com/wiki/Description.ext) for the desired mission
 2. Create a class named *dcg_settings*
-3. Add a class with the same name as the desired setting    
-4. Add the required entries as shown in the example below         
+3. Add a class with the same name as the desired setting       
 
 ```
 class dcg_settings {
-    class dcg_radio_enable {
-    	typeName = "SCALAR";
-    	value = 1;
-    };
-    class dcg_radio_commandNet {
-    	typeName = "ARRAY";
+    class dcg_main_officerPoolEast {
+    	typeName = "POOL";
     	value[] = {
-    		"plt_co",
-    		"a_sl",
-    		"b_sl"
+    		{"ALL","O_officer_F"}
     	};
     };
 };
 ```
 
 ### Mission Parameters Setup
-An overview of ARMA's mission parameters framework is located [here](https://community.bistudio.com/wiki/Arma_3_Mission_Parameters).  
-1. Create a _Params_ class in the mission's [description.ext](https://community.bistudio.com/wiki/Description.ext)     
+_Supported types: `SCALAR, BOOL, SIDE`_    
+
+An overview of ARMA's mission parameters framework is located [here](https://community.bistudio.com/wiki/Arma_3_Mission_Parameters).     
+1. Create a _Params_ class in the mission's [*description.ext*](https://community.bistudio.com/wiki/Description.ext)     
 2. Create a class with the same name as the desired setting       
 3. Add the required entries as shown in the example below          
   - **the setting will not work without the dcg_setting entry**
@@ -60,10 +62,8 @@ class Params {
 };
 ```
 
-### Using TypeName
-The **typeName** entry determines how DCG will process the setting's value.     
-Server and mission configs can evaluate the following data types `SCALAR, STRING, BOOL, SIDE, ARRAY, POOL, WORLD`.    
-Mission parameters can evaluate the following data types `SCALAR, BOOL, SIDE`.
+### TypeName Entry
+The **typeName** entry is used in DCG's config-based settings to determine how the mod will process a setting's value.
 
 - SCALAR
   - value is of type NUMBER
@@ -83,7 +83,7 @@ Mission parameters can evaluate the following data types `SCALAR, BOOL, SIDE`.
     };
   ```
 - BOOL
-  - value is of type NUMBER and processed to be of type BOOLEAN, 0 (FALSE) or 1 (TRUE)
+  - value is of type NUMBER and evaluated to be of type BOOLEAN, 0 (FALSE) or 1 (TRUE)
   ```
     class dcg_main_loadData {
         typeName = "BOOL";
