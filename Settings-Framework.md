@@ -2,10 +2,10 @@
 This framework allows server admins and mission designers to change the default mod config settings. There are five layers to the settings framework and each layer overwrites the preceding layer. For simplicity, most settings are only adjustable at the CBA Settings layer.
 
 1. mod config (default settings)
-2. [server config](#Server-Config-Setup)
-3. [mission config](#Mission-Config-Setup)
-4. [mission parameters](#Mission-Parameters-Setup)
-5. [cba settings](#Using-CBA-Settings)
+2. [server config](#server-config-setup)
+3. [mission config](#mission-config-setup)
+4. [mission parameters](#mission-parameters-setup)
+5. [cba settings](#using-cba-settings)
 
 ### Using CBA Settings
 *More information on CBA's settings framework is located [here](https://github.com/CBATeam/CBA_A3/wiki/Settings-System).*   
