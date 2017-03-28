@@ -10,7 +10,7 @@ This framework allows server admins and mission designers to change the default 
 ### Using CBA Settings
 *More information on CBA's settings framework is located [here](https://github.com/CBATeam/CBA_A3/wiki/Settings-System).*   
 
-Community Based Addon's settings framework allows server admins to tweak DCG's settings ingame. By far, it is the easiest way to adjust a setting.
+Community Based Addon's settings system allows server admins and mission designers to tweak DCG's settings ingame. By far, it is the easiest way to adjust a setting.
 
 The CBA Setting's menu can be accessed from the pause menu during a mission via `(OPTIONS >> GAME >> CONFIGURE ADDONS)` or directly during the briefing screen. DCG will only recognize settings in the server and mission tabs, settings adjusted through the client tab are ignored. Please note, a **mission restart is required for a setting change to take effect.**
 
