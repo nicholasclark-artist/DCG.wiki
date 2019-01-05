@@ -6,7 +6,7 @@ The approval regions are based on a grid system where each cell has its own appr
 ![img_approval_check](https://github.com/nicholasclark-artist/DCG/wiki/media/approval_check.jpg)
 
 ### Civilian Interactions
-DCG features several approval based interactions. The likelihood or success of these interactions will adjusted based on player's approval in a region.
+DCG features several approval based interactions. The likelihood or success of these interactions is adjusted based on the player's approval in a region.
 
 #### Questioning Civilians
 At any time a player can question a civilian unit. The civilian will respond based on your approval.
